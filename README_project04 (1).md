@@ -51,15 +51,15 @@ Yearly, monthly and weekday sales trends; category, sub-category and regional pe
 
 **Category and sub-category: sales and profit**
 
-![Category pivot](pivot.png)
+![pivot](pivot.png)
 
 **Monthly, yearly and weekday sales**
 
-![Monthly, yearly and weekly pivot](pivot1.png)
+![pivot_1](pivot1.png)
 
 **Region: sales and profit**
 
-![Region pivot](pivot2.png)
+![pivot_2](pivot2.png)
 
 ### 4. Dashboard (Power BI)
 **SuperStore Sales Trend & Forecasting Dashboard**, one interactive page with:
