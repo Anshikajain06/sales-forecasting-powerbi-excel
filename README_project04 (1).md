@@ -2,9 +2,8 @@
 
 A final-project data analysis on the SuperStore retail dataset: cleaning 51,290 order lines, finding sales trends and seasonal patterns, forecasting future sales, and presenting everything in an interactive Power BI dashboard with business recommendations.
 
-![Dashboard](images/dashboard.png)
 
-📊 [View the full Power BI dashboard (PDF)](dashboard/new.pdf)
+📊 [View the full Power BI dashboard (PDF)](new.pdf)
 
 ## Objective
 
@@ -52,15 +51,15 @@ Yearly, monthly and weekday sales trends; category, sub-category and regional pe
 
 **Category and sub-category: sales and profit**
 
-![Category pivot](images/piot2.png)
+![Category pivot](pivot.png)
 
 **Monthly, yearly and weekday sales**
 
-![Monthly, yearly and weekly pivot](images/pivot.png)
+![Monthly, yearly and weekly pivot](pivot1.png)
 
 **Region: sales and profit**
 
-![Region pivot](images/pivot1.png)
+![Region pivot](pivot2.png)
 
 ### 4. Dashboard (Power BI)
 **SuperStore Sales Trend & Forecasting Dashboard**, one interactive page with:
